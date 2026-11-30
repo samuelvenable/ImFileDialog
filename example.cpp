@@ -15,6 +15,7 @@
 
 #include <GL/glew.h>
 #if defined(__APPLE__)
+#include <AppKit/AppKit.h>
 #include <OpenGL/gl.h>
 #else
 #include <GL/gl.h>
