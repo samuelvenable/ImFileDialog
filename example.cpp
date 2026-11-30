@@ -27,6 +27,13 @@
 #pragma comment(lib, "opengl32.lib")
 #pragma comment(lib, "SDL2.lib")
 #endif
+#if defined(_WIN32)
+#if defined(IFD_USE_SYSTEM_THEME)
+#ifndef DWMWA_USE_IMMERSIVE_DARK_MODE
+#define DWMWA_USE_IMMERSIVE_DARK_MODE 20
+#endif
+#endif
+#endif
 
 #include "ImFileDialog.h"
 
