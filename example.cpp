@@ -25,7 +25,6 @@
 #pragma comment(lib, "advapi32.lib")
 #endif
 #pragma comment(lib, "opengl32.lib")
-#pragma comment(lib, "SDL2.lib")
 #endif
 #if defined(_WIN32)
 #if defined(IFD_USE_SYSTEM_THEME)
