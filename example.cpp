@@ -25,6 +25,7 @@
 #pragma comment(lib, "advapi32.lib")
 #endif
 #pragma comment(lib, "opengl32.lib")
+#pragma comment(lib, "SDL2.lib")
 #endif
 
 #include "ImFileDialog.h"
