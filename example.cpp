@@ -10,6 +10,7 @@
 #include <windows.h>
 #if defined(IFD_USE_SYSTEM_THEME)
 #include <dwmapi.h>
+#include <SDL_syswm.h>
 #endif
 #endif
 
