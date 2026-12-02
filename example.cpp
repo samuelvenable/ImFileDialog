@@ -355,11 +355,11 @@ int main(int argc, char *argv[]) {
   #if (defined(_WIN32) && defined(IFD_USE_SYSTEM_THEME))
   SDL_SysWMinfo system_info;
   SDL_VERSION(&system_info.version);
-  if (!SDL_GetWindowWMInfo(window, &system_info)) {
+  if (!SDL_GetWindowWMInfo(wnd, &system_info)) {
     printf("SDL_GetWindowWMInfo failed\n");
     return 0;
   }
-  hWnd = system_info.info.win.window;
+  HWND hWnd = system_info.info.win.window;
   SwitchToDarkThemeRelativeToCurrentTheme(hWnd);
   #endif
 
