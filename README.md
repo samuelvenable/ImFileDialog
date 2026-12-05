@@ -60,19 +60,5 @@ cmake --build .
 ./ImFileDialogExample
 ```
 
-## Screenshots
-
-Windows:
-
-![win32.png](screenshots/win32.png)
-
-Macintosh:
-
-![macos.png](screenshots/macos.png)
-
-Ubuntu:
-
-![linux.png](screenshots/linux.png)
-
 ## LICENSE
 ImFileDialog is licensed under MIT license. See [LICENSE.txt](./LICENSE.txt) for more details. 
