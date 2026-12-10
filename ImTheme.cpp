@@ -36,15 +36,6 @@ namespace {
   #endif
 
   #if (defined(_WIN32) && defined(IFD_USE_SYSTEM_THEME))
-  BOOL CALLBACK EnumWindowsProc(HWND hWnd, LPARAM lParam) {
-    DWORD hWndProcessId = 0;
-    GetWindowThreadProcessId(hWnd, &hWndProcessId);
-    if (hWndProcessId == GetCurrentProcessId()) {
-      SwitchToDarkThemeRelativeToCurrentTheme(hWnd);
-    }
-    return TRUE;
-  }
-
   BOOL isLightTheme() {
     DWORD value = 1;
     DWORD dataSize = sizeof(value);
@@ -56,6 +47,15 @@ namespace {
   void SwitchToDarkThemeRelativeToCurrentTheme(HWND hWnd) {
     BOOL isDarkTheme = !isLightTheme();
     DwmSetWindowAttribute(hWnd, DWMWA_USE_IMMERSIVE_DARK_MODE, &isDarkTheme, sizeof(isDarkTheme));
+  }
+
+  BOOL CALLBACK EnumWindowsProc(HWND hWnd, LPARAM lParam) {
+    DWORD hWndProcessId = 0;
+    GetWindowThreadProcessId(hWnd, &hWndProcessId);
+    if (hWndProcessId == GetCurrentProcessId()) {
+      SwitchToDarkThemeRelativeToCurrentTheme(hWnd);
+    }
+    return TRUE;
   }
 
   RGBValues GetWindowColor() {
