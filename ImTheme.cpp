@@ -1,6 +1,7 @@
 #include "ImTheme.h"
 #include <imgui/imgui.h>
 #include <apifilesystem/filesystem.hpp>
+#include <clocale>
 #if (defined(_WIN32) && defined(IFD_USE_SYSTEM_THEME))
 #include <windows.h>
 #include <dwmapi.h>
