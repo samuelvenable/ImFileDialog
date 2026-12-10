@@ -235,8 +235,7 @@ namespace {
     gtk_widget_path_unref(path);
     g_object_unref(ctx);
     if (!exists) {
-      if (!ngs::fs::environment_get_variable("XDG_CURRENT_DESKTOP").compare("ubuntu:GNOME"))
-      gdk_rgba_parse(&rgbColor, "#e95420"); else gdk_rgba_parse(&rgbColor, "#3584e4");
+      gdk_rgba_parse(&rgbColor, "#3584e4");
     }
     result.red = (float)rgbColor.red;
     result.green = (float)rgbColor.green;
