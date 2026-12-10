@@ -60,6 +60,7 @@ endif()
 set(SOURCES
 	example.cpp
 	ImFileDialog.cpp
+	ImTheme.cpp
 	libs/imgui/imgui.cpp
 	libs/imgui/imgui_widgets.cpp
 	libs/imgui/imgui_draw.cpp
