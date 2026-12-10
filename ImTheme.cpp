@@ -4,7 +4,7 @@
 #if (defined(_WIN32) && defined(IFD_USE_SYSTEM_THEME))
 #include <windows.h>
 #include <dwmapi.h>
-#elif (defined(__APPLE__) && defined(IFD_USE_SYSTEM_THEME)))
+#elif (defined(__APPLE__) && defined(IFD_USE_SYSTEM_THEME))
 #include <AppKit/AppKit.h>
 #elif (((defined(__linux__) && !defined(__ANDROID__)) || (defined(__FreeBSD__) || defined(__DragonFly__) || defined(__NetBSD__) || defined(__OpenBSD__)) || defined(__sun)) && defined(IFD_USE_SYSTEM_THEME))
 #include <gio/gio.h>
