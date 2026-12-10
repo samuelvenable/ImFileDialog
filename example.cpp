@@ -8,9 +8,6 @@
 
 #if defined(_WIN32)
 #include <windows.h>
-#if defined(IFD_USE_SYSTEM_THEME)
-#include <SDL_syswm.h>
-#endif
 #endif
 
 #include <GL/glew.h>
@@ -66,17 +63,6 @@ int main(int argc, char *argv[]) {
     printf("Failed to initialize GLEW\n");
     return 0;
   }
-
-  #if (defined(_WIN32) && defined(IFD_USE_SYSTEM_THEME))
-  SDL_SysWMinfo system_info;
-  SDL_VERSION(&system_info.version);
-  if (!SDL_GetWindowWMInfo(wnd, &system_info)) {
-    printf("SDL_GetWindowWMInfo failed\n");
-    return 0;
-  }
-  HWND hWnd = system_info.info.win.window;
-  SwitchToDarkThemeRelativeToCurrentTheme(hWnd);
-  #endif
 
   // imgui
   static std::string ini;
