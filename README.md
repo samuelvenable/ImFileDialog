@@ -1,6 +1,12 @@
 # ImFileDialog
 A simple file dialog library for Dear ImGui.
 
+![Windows](win32.gif)
+
+![macOS](macos.gif)
+
+![Linux](linux.gif)
+
 This library supports favorites, default native icon theme, image previews, zooming in, etc.
 
 ## Usage
