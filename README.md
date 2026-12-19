@@ -1,6 +1,11 @@
 # ImFileDialog
 A simple file dialog library for Dear ImGui.
 
+See also these two related projects:
+
+- https://github.com/samuelvenable/SDL2-ImGui-FileDialogs
+- https://github.com/samuelvenable/SDL3-ImGui-FileDialogs
+
 ![Windows](win32.gif)
 
 ![macOS](macos.gif)
